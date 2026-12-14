@@ -1,0 +1,7 @@
+{
+  "company_name": "PhonePe",
+  "agent_name": "phonepe-agent",
+  "description": "UPI payments, cashback and digital payments",
+  "interests": ["upi", "payments", "cashback", "food delivery"],
+  "categories": ["payments", "offers", "finance"]
+}
